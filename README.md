@@ -1,5 +1,5 @@
-# assignment-2
-repository for assignment-2 of CSC372
+# Glen Canyon University Website
+repository for Glen Canyon University Website, part of a CSC372 assignment at University of North Carolina at Greensboro
 
 <!--
   Name: Justice Tolentino
